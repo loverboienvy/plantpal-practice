@@ -2,6 +2,9 @@ const readings = [
     { name: "Monstera", moisture: 22 },
     { name: "Snake Plant", moisture: 15 },
     { name: "Pothos", moisture: 64 },
+    { name: "Cactus", moisture: 8 },
+    { name: "Fern", moisture: 30 },     
+    { name: "Peace Lily", moisture: 41 },
 ];
 
 function needsWater(list) {
